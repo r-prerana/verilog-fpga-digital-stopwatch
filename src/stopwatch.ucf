@@ -1,0 +1,42 @@
+# FPGA Pin Constraints (Xilinx PlanAhead / ISE UCF)
+NET "clk"   LOC = P51;
+NET "reset" LOC = P22;
+NET "start" LOC = P24;
+NET "stop"  LOC = P30;
+
+# 7-Segment Display Enable Pins
+NET "enable[3]" LOC = P5;
+NET "enable[2]" LOC = P6;
+NET "enable[1]" LOC = P7;
+NET "enable[0]" LOC = P8;
+
+# 7-Segment Cathode Pins
+NET "segments[7]" LOC = P17;
+NET "segments[6]" LOC = P16;
+NET "segments[5]" LOC = P15;
+NET "segments[4]" LOC = P14;
+NET "segments[3]" LOC = P12;
+NET "segments[2]" LOC = P11;
+NET "segments[1]" LOC = P10;
+NET "segments[0]" LOC = P9;
+
+# Binary BCD LED Outputs
+NET "led_min_tens[3]" LOC = P21;
+NET "led_min_tens[2]" LOC = P23;
+NET "led_min_tens[1]" LOC = P26;
+NET "led_min_tens[0]" LOC = P29;
+
+NET "led_min_ones[3]" LOC = P32;
+NET "led_min_ones[2]" LOC = P34;
+NET "led_min_ones[1]" LOC = P39;
+NET "led_min_ones[0]" LOC = P38;
+
+NET "led_sec_tens[3]" LOC = P43;
+NET "led_sec_tens[2]" LOC = P45;
+NET "led_sec_tens[1]" LOC = P47;
+NET "led_sec_tens[0]" LOC = P50;
+
+NET "led_sec_ones[3]" LOC = P58;
+NET "led_sec_ones[2]" LOC = P62;
+NET "led_sec_ones[1]" LOC = P66;
+NET "led_sec_ones[0]" LOC = P69;
